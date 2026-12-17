@@ -173,5 +173,4 @@ Route::get('/wallet', [WalletController::class,'index'])->name('wallet.show');
 Route::get('/fund-wallet', [WalletController::class,'fundWallet'])->name('wallet.fund');
 // Wallet transactions
 Route::get('/transactions', [WalletController::class,'transactions'])->name('wallet.transactions');
-
 });
